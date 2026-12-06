@@ -1,0 +1,104 @@
+.craft {
+  padding-block: var(--section-y);
+  background-color: var(--color-ivory);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.craft__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .craft__layout {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+.craft__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.craft__title {
+  font-size: var(--text-h1);
+}
+
+.craft__lead {
+  margin: 0;
+  font-size: var(--text-lead);
+  color: var(--color-charcoal-muted);
+  max-width: 40ch;
+}
+
+.craft__details {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--color-hairline);
+}
+
+.craft__detail-row {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 1rem;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.craft__detail-num {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-emerald);
+}
+
+.craft__detail-title {
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 0.3rem;
+}
+
+.craft__detail-text {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-charcoal-muted);
+}
+
+.craft__visual {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-ivory-elevated);
+}
+
+.craft__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% 65%;
+  transform: scale(1.28);
+  transition: transform 1.2s var(--ease-editorial);
+}
+
+.craft__visual:hover .craft__img {
+  transform: scale(1.34);
+}
+
+.craft__frame-note {
+  position: absolute;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  background-color: rgba(247, 244, 238, 0.92);
+  backdrop-filter: blur(8px);
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--color-hairline);
+  font-size: var(--text-micro);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+}

@@ -1,0 +1,124 @@
+.piece-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(9, 33, 24, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  animation: modalFadeIn 0.3s var(--ease-editorial);
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.piece-modal {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  max-height: 90svh;
+  overflow-y: auto;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-champagne-hairline);
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 820px) {
+  .piece-modal {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.piece-modal__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background-color: var(--color-ivory-elevated);
+  overflow: hidden;
+}
+
+.piece-modal__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.piece-modal__content {
+  padding: clamp(1.75rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.piece-modal__close {
+  position: absolute;
+  top: 1.15rem;
+  right: 1.15rem;
+  z-index: 2;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--color-hairline);
+  color: var(--color-charcoal);
+  transition: background-color var(--duration-fast) var(--ease-editorial);
+}
+
+.piece-modal__close:hover {
+  background-color: var(--color-emerald);
+  color: var(--color-ivory);
+}
+
+.piece-modal__title {
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  margin: 0.65rem 0 1rem;
+}
+
+.piece-modal__divider {
+  height: 1px;
+  background-color: var(--color-hairline);
+  margin-block: 1.5rem;
+}
+
+.piece-modal__label {
+  display: block;
+  font-size: var(--text-micro);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-charcoal-muted);
+  margin-bottom: 0.45rem;
+}
+
+.piece-modal__text {
+  margin: 0;
+  color: var(--color-charcoal);
+  line-height: 1.7;
+}
+
+.piece-modal__disclaimer {
+  padding: 1rem 1.15rem;
+  background-color: var(--color-ivory-elevated);
+  border-left: 2px solid var(--color-emerald);
+  font-size: var(--text-sm);
+  color: var(--color-charcoal-muted);
+  line-height: 1.55;
+}
+
+.piece-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}

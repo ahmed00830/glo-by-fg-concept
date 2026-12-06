@@ -1,0 +1,186 @@
+.collections {
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  background-color: var(--color-ivory);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.collections__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+@media (min-width: 720px) {
+  .collections__header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.collections__title {
+  font-size: var(--text-h2);
+  margin-top: 0.6rem;
+}
+
+.collections__view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--text-micro);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  border-bottom: 1px solid var(--color-champagne-hairline);
+  padding-bottom: 0.3rem;
+  align-self: flex-start;
+  transition:
+    color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial);
+}
+
+@media (min-width: 720px) {
+  .collections__view-all {
+    align-self: auto;
+  }
+}
+
+.collections__view-all:hover {
+  color: var(--color-emerald);
+  border-color: var(--color-emerald);
+}
+
+/* 4-column tall editorial row on desktop, 2-col on tablet/mobile */
+.collections__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(0.85rem, 2vw, 1.5rem);
+}
+
+@media (min-width: 1024px) {
+  .collections__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+  }
+}
+
+.collection-card {
+  position: relative;
+  display: block;
+  text-align: left;
+  aspect-ratio: 3 / 4.25;
+  overflow: hidden;
+  background-color: var(--color-emerald);
+  border: 1px solid var(--color-hairline);
+}
+
+.collection-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s var(--ease-editorial);
+}
+
+.collection-card::after {
+  content: '';
+  position: absolute;
+  inset: 0.65rem;
+  border: 1px solid rgba(241, 230, 214, 0.34);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--duration-med) var(--ease-editorial);
+}
+
+.collection-card:hover::after,
+.collection-card:focus-visible::after {
+  opacity: 1;
+}
+
+.collection-card__meta {
+  position: absolute;
+  inset: 1.25rem 1.25rem auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: rgba(241, 230, 214, 0.92);
+  font-size: 0.55rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.collection-card__meta span:first-child {
+  color: var(--color-champagne);
+}
+
+.collection-card:hover .collection-card__img {
+  transform: scale(1.055);
+}
+
+.collection-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(9, 45, 37, 0.08) 0%,
+    rgba(33, 29, 25, 0.05) 45%,
+    rgba(9, 45, 37, 0.82) 100%
+  );
+  pointer-events: none;
+  transition: opacity var(--duration-med) var(--ease-editorial);
+}
+
+.collection-card__overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: clamp(1rem, 2vw, 1.65rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--color-white);
+}
+
+.collection-card__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.8vw, 1.65rem);
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 0;
+}
+
+.collection-card__arrow {
+  flex-shrink: 0;
+  color: var(--color-champagne);
+  transition: transform var(--duration-fast) var(--ease-editorial);
+}
+
+.collection-card:hover .collection-card__arrow {
+  transform: translateX(4px);
+}
+
+.collections__footnote {
+  margin: 1.5rem 0 0;
+  font-size: var(--text-micro);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-charcoal-subtle);
+}
+
+@media (min-width: 1024px) {
+  .collection-card:nth-child(even) {
+    transform: translateY(2rem);
+  }
+}
+
+@media (max-width: 420px) {
+  .collection-card__meta {
+    inset: 0.8rem 0.8rem auto;
+    font-size: 0.48rem;
+    letter-spacing: 0.1em;
+  }
+}

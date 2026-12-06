@@ -1,0 +1,172 @@
+.academy {
+  padding-block: clamp(4.5rem, 8vw, 7rem);
+  background-color: var(--color-ivory);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.academy__split {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid var(--color-hairline);
+  background-color: var(--color-ivory-elevated);
+}
+
+@media (min-width: 900px) {
+  .academy__split {
+    grid-template-columns: 0.95fr 1.15fr;
+  }
+}
+
+.academy__copy {
+  padding: clamp(2.25rem, 5vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.35rem;
+}
+
+.academy__title {
+  font-size: clamp(1.85rem, 3vw, 2.7rem);
+  line-height: 1.12;
+}
+
+.academy__intro {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-charcoal-muted);
+  line-height: 1.75;
+  max-width: 44ch;
+}
+
+.academy__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: var(--text-micro);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-emerald);
+  border-bottom: 1px solid var(--color-champagne-hairline);
+  padding-bottom: 0.3rem;
+  margin-top: 0.25rem;
+  transition: border-color var(--duration-fast) var(--ease-editorial);
+}
+
+.academy__toggle:hover {
+  border-color: var(--color-emerald);
+}
+
+.academy__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-emerald);
+  border-top: 1px solid var(--color-hairline);
+}
+
+@media (min-width: 900px) {
+  .academy__media {
+    aspect-ratio: auto;
+    min-height: 400px;
+    border-top: none;
+    border-left: 1px solid var(--color-hairline);
+  }
+}
+
+.academy__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  transition: transform 1.2s var(--ease-editorial);
+}
+
+.academy__split:hover .academy__img {
+  transform: scale(1.04);
+}
+
+/* 3 Educational Cards Grid */
+.academy__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 900px) {
+  .academy__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.academy-card {
+  border: 1px solid var(--color-hairline);
+  background-color: var(--color-ivory-elevated);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color var(--duration-fast) var(--ease-editorial);
+}
+
+.academy-card:hover {
+  border-color: var(--color-champagne);
+}
+
+.academy-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.academy-card__index {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--color-champagne);
+}
+
+.academy-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.1vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.academy-card__summary {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-charcoal-muted);
+  line-height: 1.68;
+}
+
+.academy-card__list {
+  margin: auto 0 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--color-hairline);
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.academy-card__list li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: var(--text-sm);
+  color: var(--color-charcoal-muted);
+  line-height: 1.55;
+}
+
+.academy-card__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 5px;
+  height: 1px;
+  background-color: var(--color-champagne);
+}
