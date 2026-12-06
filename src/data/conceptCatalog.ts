@@ -1,5 +1,8 @@
 import collectionRingsImg from '../assets/collection-rings.jpg';
 import collectionEarringsImg from '../assets/collection-earrings.jpg';
+import collectionEmeraldStoriesImg from '../assets/collection-emerald-stories.jpg';
+import collectionModernClassicsImg from '../assets/collection-modern-classics.jpg';
+import heroEditorialEmeraldImg from '../assets/hero-editorial-emerald.jpg';
 import pieceEarringsAltImg from '../assets/piece-earrings-alt.jpg';
 import showroomCairoImg from '../assets/showroom-cairo.jpg';
 
@@ -8,9 +11,9 @@ export const BRAND_LINKS = {
   linkedin: 'https://eg.linkedin.com/company/glo-by-fg',
 } as const;
 
-export const HERO_IMAGE = collectionRingsImg;
+export const HERO_IMAGE = heroEditorialEmeraldImg;
 export const PHILOSOPHY_IMAGE = pieceEarringsAltImg;
-export const CRAFTSMANSHIP_IMAGE = collectionRingsImg;
+export const CRAFTSMANSHIP_IMAGE = collectionEarringsImg;
 export const SHOWROOM_IMAGE = showroomCairoImg;
 
 export type CollectionSlug =
@@ -61,8 +64,8 @@ export const CONCEPT_COLLECTIONS: ConceptCollection[] = [
     subtitle: 'Concept Collection Study',
     description:
       'A chromatic study in deep forest green and warm stone, celebrating natural gemstones as focal architecture.',
-    image: showroomCairoImg,
-    imageAlt: 'Minimalist gallery plinths with deep forest-green marble and warm limestone arches',
+    image: collectionEmeraldStoriesImg,
+    imageAlt: 'Emerald jewelry concept study with deep green gemstones and warm stone tones',
     objectPosition: 'center center',
   },
   {
@@ -72,8 +75,8 @@ export const CONCEPT_COLLECTIONS: ConceptCollection[] = [
     subtitle: 'Concept Collection Study',
     description:
       'Quiet, enduring forms pared back to pure line, proportion, and tactile surface.',
-    image: pieceEarringsAltImg,
-    imageAlt: 'Minimalist fine jewelry composition on textured ivory plaster with soft gallery shadows',
+    image: collectionModernClassicsImg,
+    imageAlt: 'Timeless fine jewelry composition with restrained editorial lighting',
     objectPosition: 'center 40%',
   },
 ];
@@ -125,13 +128,12 @@ export const CONCEPT_PIECES: ConceptPiece[] = [
     collectionId: 'emerald-stories',
     collectionLabel: 'Emerald Stories',
     studyCode: 'CONCEPT PIECE — STUDY 03',
-    image: showroomCairoImg,
-    imageAlt: 'Concept architectural emerald and limestone gallery study',
-    objectPosition: '62% 58%',
-    imageScale: 1.15,
-    formNote: 'Deep forest-green tonal study framed by warm Cairo limestone geometry.',
+    image: collectionEmeraldStoriesImg,
+    imageAlt: 'Emerald jewelry concept study with deep green gemstones and warm stone tones',
+    objectPosition: 'center center',
+    formNote: 'Deep forest-green gemstone study framed by warm metal and stone-toned light.',
     intent:
-      'Inspired by the architectural rhythm of Heliopolis, pairing deep emerald tones with quiet travertine surfaces.',
+      'A chromatic study celebrating emerald presence through restrained proportion, clarity, and architectural balance.',
   },
   {
     id: 'ivory-arc-ear-study',

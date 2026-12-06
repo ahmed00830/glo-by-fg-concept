@@ -81,6 +81,7 @@ export function Navbar() {
             type="button"
             className="site-header__menu-btn"
             aria-label="Close navigation menu"
+            tabIndex={menuOpen ? 0 : -1}
             onClick={() => setMenuOpen(false)}
           >
             <CloseIcon />

@@ -24,7 +24,7 @@
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
-  height: 4.75rem;
+  height: var(--header-height);
   gap: 2rem;
 }
 

@@ -71,7 +71,7 @@
   position: relative;
   display: block;
   text-align: left;
-  aspect-ratio: 3 / 4.25;
+  aspect-ratio: 3 / 4.12;
   overflow: hidden;
   background-color: var(--color-emerald);
   border: 1px solid var(--color-hairline);
@@ -173,7 +173,8 @@
 
 @media (min-width: 1024px) {
   .collection-card:nth-child(even) {
-    transform: translateY(2rem);
+    aspect-ratio: 3 / 4.2;
+    transform: translateY(1.5rem);
   }
 }
 
@@ -182,5 +183,9 @@
     inset: 0.8rem 0.8rem auto;
     font-size: 0.48rem;
     letter-spacing: 0.1em;
+  }
+
+  .collection-card__meta span:last-child {
+    display: none;
   }
 }

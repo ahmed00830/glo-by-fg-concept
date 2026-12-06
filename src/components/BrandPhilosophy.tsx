@@ -10,7 +10,7 @@ export function BrandPhilosophy() {
           <div className="philosophy__media reveal-media">
             <img
               src={CRAFTSMANSHIP_IMAGE}
-              alt="Macro detail of sculptural brushed champagne-gold rings and diamond facets on travertine"
+              alt="Sculptural champagne-gold earrings displayed on warm travertine"
               loading="lazy"
               className="philosophy__img"
             />

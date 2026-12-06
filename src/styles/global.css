@@ -16,6 +16,10 @@ html {
   text-rendering: optimizeLegibility;
 }
 
+section[id]:not(#top) {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
 body {
   margin: 0;
   background-color: var(--color-ivory);

@@ -52,7 +52,10 @@ export function PieceModal({ piece, onClose }: PieceModalProps) {
             src={piece.image}
             alt={piece.imageAlt}
             className="piece-modal__img"
-            style={{ objectPosition: piece.objectPosition ?? 'center center' }}
+            style={{
+              objectPosition: piece.objectPosition ?? 'center center',
+              transform: piece.imageScale ? `scale(${piece.imageScale})` : undefined,
+            }}
           />
         </div>
 
